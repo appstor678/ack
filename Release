@@ -1,0 +1,21 @@
+Origin: ACK Repo
+Label: ACK Repo
+Suite: stable
+Version: 1.0
+Codename: raphael
+Date: Tue, 01 Dec 2026 16:47:44 +0000
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: consolidated local tweak repo
+MD5Sum:
+ 6554eac648dad2f93f4276fcd39aa576 2326490 Packages
+ 0cacdb6e62fb2890ded5a6a9d87f757b 564121 Packages.gz
+ 01924d5910ce6fbe606e242009fdb83e 444806 Packages.bz2
+SHA1:
+ 7b6a52e8982f8b8858ddcf52dd171556c2b358f3 2326490 Packages
+ f10dc401068d38f175de20f838d4172bb0a40cad 564121 Packages.gz
+ 2e8d25f0b75714a370f74fd963bfc0eebd8d33e1 444806 Packages.bz2
+SHA256:
+ 84644502c94bea49809983108780ce2714f934de414850099b4de88077ed2212 2326490 Packages
+ dfc90b1556b341c7c0131551c42206b225696c95e9b51ecca7ea68d99f2c8800 564121 Packages.gz
+ c5b7d5571e34774f0c6d7a2f7fb4b804c9ddac882b95dea8723408513bc0925c 444806 Packages.bz2
